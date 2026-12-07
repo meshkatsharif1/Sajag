@@ -1,0 +1,38 @@
+{
+  "total_samples": 36,
+  "label_distribution": {
+    "scam": 18,
+    "legitimate": 18
+  },
+  "category_distribution": {
+    "mfs_impersonation": 4,
+    "bank_impersonation": 1,
+    "job_recruitment": 2,
+    "prize_reward": 3,
+    "government_impersonation": 1,
+    "investment_financial": 2,
+    "delivery_parcel": 2,
+    "credential_phishing": 3,
+    "legitimate": 18
+  },
+  "language_distribution": {
+    "bangla": 10,
+    "banglish": 9,
+    "english": 10,
+    "mixed": 7
+  },
+  "split_distribution": {
+    "train": 20,
+    "validation": 8,
+    "test": 8
+  },
+  "synthetic_count": 36,
+  "avg_char_length": 66.36,
+  "leakage_checks": {
+    "train_val_overlap": 0,
+    "train_test_overlap": 0,
+    "val_test_overlap": 0
+  },
+  "suitable_for_production": false,
+  "suitability_note": "Small 36-sample synthetic corpus: suitable for pipeline verification and baseline experiments only."
+}
